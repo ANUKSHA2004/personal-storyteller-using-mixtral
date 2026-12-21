@@ -1,81 +1,112 @@
-# Personal Storyteller Using Mixtral and gTTS
+# 🎙️ Personal Storyteller Using Mixtral and gTTS
 
-## Project Overview
+**An AI-Powered Story Generation and Text-to-Speech Application**
 
-This project demonstrates how to build an AI-powered personal storyteller using Mixtral and Google Text-to-Speech (gTTS).
+## 👩‍💻 Author
 
-It uses IBM watsonx.ai to access foundation models and generate stories based on user input. The generated stories can then be converted into audio using gTTS.
+**Anuksha**
 
-## Objectives
+## 📌 Project Overview
 
-- Understand how Large Language Models (LLMs) work.
-- Explore the Mixtral foundation model.
+The Personal Storyteller project is an AI-powered application that generates creative stories using the Mixtral Large Language Model (LLM) and converts the generated text into speech using Google Text-to-Speech (gTTS).
+
+This project uses IBM watsonx.ai to access foundation models and demonstrates how Large Language Models and Text-to-Speech technology can work together to create an interactive storytelling experience.
+
+## 🎯 Objectives
+
+- Explore the capabilities of Large Language Models (LLMs).
+- Understand and work with the Mixtral foundation model.
 - Generate creative stories using AI.
 - Convert generated text into speech using gTTS.
-- Learn to work with IBM watsonx.ai.
+- Gain hands-on experience with IBM watsonx.ai.
 
-## Technologies Used
+## 🏗️ System Architecture
 
-- Python
-- IBM watsonx.ai
-- Mixtral LLM
-- Google Text-to-Speech (gTTS)
-- Jupyter Notebook
+The architecture illustrates the complete workflow, from user input to AI-generated story audio output.
 
-## Project Workflow
+![Architecture Diagram](architecture.png)
 
-1. Configure IBM watsonx.ai API credentials.
-2. Connect to the Mixtral foundation model.
-3. Define the model parameters.
-4. Generate a story using the language model.
-5. Convert the generated story into speech using gTTS.
-6. Generate audio output.
+## 🛠️ Technologies Used
 
-## Project Structure
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| IBM watsonx.ai | Foundation model platform |
+| Mixtral | AI story generation |
+| gTTS | Text-to-speech conversion |
+| Jupyter Notebook | Development environment |
+
+## ⚙️ Project Workflow
+
+1. **User Input:** The user provides a prompt or topic for the story.
+2. **Jupyter Notebook:** Python processes the user input.
+3. **IBM watsonx.ai:** Establishes the connection to the foundation model.
+4. **Mixtral LLM:** Generates a creative story based on the input.
+5. **Story Generation:** The generated text is returned.
+6. **Text-to-Speech:** gTTS converts the story into spoken audio.
+7. **Audio Generation:** The speech is generated as an audio file.
+8. **Final Output:** The user can listen to the generated story.
+
+## 📂 Project Structure
 
 ```text
 personal-storyteller-using-mixtral/
 │
 ├── Personal_Storyteller.ipynb
 ├── README.md
-└── requirements.txt
+├── requirements.txt
+└── architecture.png
 ```
 
-## Setup and Installation
+## 🚀 Installation and Setup
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/YOUR-USERNAME/personal-storyteller-using-mixtral.git
 ```
 
-### 2. Install the required libraries
+### 2. Navigate to the Project Folder
+
+```bash
+cd personal-storyteller-using-mixtral
+```
+
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3. Configure API Credentials
+### 4. Configure IBM watsonx.ai
 
-Set up your IBM watsonx.ai API credentials and project ID before running the notebook.
+- Set up your IBM watsonx.ai account.
+- Obtain the required API credentials.
+- Configure the project ID.
+- Keep all credentials private.
 
-**Important:** Never share your API keys or secret credentials publicly.
+### 5. Run the Notebook
 
-### 4. Run the Notebook
+Open `Personal_Storyteller.ipynb` using Jupyter Notebook and execute the cells step by step.
 
-Open the Jupyter Notebook and execute the cells step by step.
+## 📚 Learning Outcomes
 
-## Learning Outcomes
+- Understanding Large Language Models.
+- Working with the Mixtral foundation model.
+- Integrating IBM watsonx.ai with Python.
+- Generating AI-based stories.
+- Converting text into speech using gTTS.
 
-- Hands-on experience with foundation models.
-- Understanding AI-based story generation.
-- Practical experience with text-to-speech conversion.
-- Working with IBM watsonx.ai and Python.
+## 🙏 Acknowledgement
 
-## Acknowledgement
+This project was completed as part of a guided hands-on lab provided by **Skills Network**.
 
-This project was developed as part of the Skills Network guided lab.
+## 👩‍💻 Developed By
 
-## License
+**Anuksha**
 
-This project is intended for educational and learning purposes.
+*Exploring AI, LLMs and Generative AI through hands-on projects.*
+
+---
+
+⭐ If you find this project interesting, feel free to explore the notebook and learn from it!
